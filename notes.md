@@ -19,6 +19,7 @@
 - [Задачи](#задачи)
   - [SVM](#svm)
   - [Gini](#gini)
+  - [Практика](#практика)
 
 ## 1. График 1
 
@@ -297,3 +298,5 @@ Dropout (в нейросетях)
 ![alt image](pics/svm.png)
 ### Gini
 ![alt image](pics/gini.png)
+### Практика
+![alt text](pics/task.png)
